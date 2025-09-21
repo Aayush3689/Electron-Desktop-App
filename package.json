@@ -1,0 +1,11 @@
+{
+    "name": "lets_cook",
+    "version": "1.0.0",
+    "main": "index.js",
+    "devDependencies": {
+        "electron": "^38.1.2"
+    },
+    "scripts": {
+        "start": "electron ."
+    }
+}
